@@ -1,0 +1,3 @@
+id: kb-011
+topic: products
+text: Classic Cold Brew contains only coffee and water: no sugar, no milk, vegan and gluten-free. Hazelnut Cold Brew adds natural hazelnut flavour and 4 g sugar per bottle, and is made in a facility that also handles tree nuts.

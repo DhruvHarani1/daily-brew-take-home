@@ -1,0 +1,3 @@
+id: kb-014
+topic: orders
+text: Payment options: UPI, debit and credit cards, net banking, and cash on delivery for orders up to ₹2,000 (₹30 COD fee).

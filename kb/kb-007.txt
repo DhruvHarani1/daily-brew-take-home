@@ -1,0 +1,3 @@
+id: kb-007
+topic: brewing
+text: French press: use 1 part coarse-ground coffee to 15 parts water at about 93°C (just off the boil). Stir, steep for 4 minutes, press slowly and serve straight away.

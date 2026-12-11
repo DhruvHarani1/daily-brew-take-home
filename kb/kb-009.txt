@@ -1,0 +1,3 @@
+id: kb-009
+topic: storage
+text: Unopened cold brew bottles keep for 60 days in the fridge; the best-before date is printed on the neck. Do not freeze the bottles. Unopened instant coffee keeps for 12 months; close the jar tightly after each use and keep it dry.

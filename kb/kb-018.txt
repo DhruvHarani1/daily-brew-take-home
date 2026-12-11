@@ -1,0 +1,3 @@
+id: kb-018
+topic: support
+text: Support team hours: 9 AM to 9 PM IST, all days. Customers can reach us on WhatsApp or email; the support team handles order status, refunds and complaints.

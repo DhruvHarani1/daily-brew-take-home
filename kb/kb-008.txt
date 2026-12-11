@@ -1,0 +1,3 @@
+id: kb-008
+topic: brewing
+text: Instant coffee: stir 1 teaspoon (about 2 g) into 150 ml hot (not boiling) water or milk. For iced coffee, dissolve it in 2 tablespoons of hot water first, then add cold milk and ice.

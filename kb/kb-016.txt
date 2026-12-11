@@ -1,0 +1,3 @@
+id: kb-016
+topic: returns
+text: Food items cannot be returned once opened. If an item arrives damaged, leaking or wrong, report it within 48 hours of delivery with a photo; we will send a replacement or refund to the original payment method within 5–7 business days.

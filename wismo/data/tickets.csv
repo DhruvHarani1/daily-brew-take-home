@@ -1,0 +1,89 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9887906704,2026-11-20T09:18:15,instagram,Order shows delivered but I didn't get it,open
+T504,9327268503,2026-11-17T17:17:37,whatsapp,Delivery boy never came,open
+T505,9566609283,2026-11-14T22:58:20,whatsapp,"Order shows delivered, but nothing came",closed
+T506,9506448196,2026-11-22T14:52:12,whatsapp,"Order shows delivered, but nothing came",open
+T507,9621828280,2026-11-20T04:08:51,email,"Order shows delivered, but nothing came",open
+T508,9935021998,2026-11-27T03:26:00,whatsapp,Please cancel my order,closed
+T509,9313814138,2026-11-21T06:43:22,whatsapp,where is my order??,open
+T510,9319321646,2026-11-27T05:19:00,email,Order kab aayega?,open
+T511,9607526654,2026-11-17T03:55:00,whatsapp,Delivery boy never came,closed
+T512,9841057474,2026-11-25T16:50:46,whatsapp,"Order shows delivered, but nothing came",closed
+T513,9645276696,2026-11-27T09:00:00,whatsapp,Please cancel my order,open
+T514,9378304807,2026-11-15T01:01:40,email,Delivery boy never came,open
+T515,9314289692,2026-11-27T07:11:00,instagram,Tracking hasn't moved in 4 days,closed
+T516,9834717549,2026-11-27T09:45:00,whatsapp,where is my order??,closed
+T517,9811890569,2026-11-27T07:27:00,email,Order kab ship hoga?,closed
+T518,9566609283,2026-11-11T10:58:20,instagram,Order shows delivered but I didn't get it,open
+T519,9566609283,2026-11-12T12:58:20,email,"Order shows delivered, but nothing came",closed
+T520,9841057474,2026-11-27T07:47:00,instagram,"Order shows delivered, but nothing came",closed
+T521,9838194420,2026-11-12T17:22:52,whatsapp,Delivery boy never came,closed
+T522,9629908599,2026-11-27T03:29:00,whatsapp,Tracking hasn't moved in 4 days,open
+T523,9217326729,2026-11-19T03:33:32,whatsapp,Delivery boy never came,closed
+T524,9130816384,2026-11-16T06:36:43,whatsapp,"Order shows delivered, but nothing came",open
+T525,9369953851,2026-11-22T17:14:33,email,Delivery boy never came,closed
+T526,9734036506,2026-11-18T12:39:18,whatsapp,Order shows delivered but I didn't get it,open
+T527,9506448196,2026-11-17T11:10:34,whatsapp,"Order shows delivered, but nothing came",open
+T528,9314289692,2026-11-25T07:16:34,email,mera order kahan hai,closed
+T529,9882893941,2026-11-21T10:19:41,whatsapp,"Order shows delivered, but nothing came",open
+T530,9389998761,2026-11-13T07:54:42,whatsapp,"Order shows delivered, but nothing came",open
+T531,9811890569,2026-11-27T09:22:00,email,Please cancel my order,open
+T532,9369953851,2026-11-24T05:14:33,whatsapp,Order shows delivered but I didn't get it,closed
+T533,9788785773,2026-11-27T02:00:00,instagram,"Order shows delivered, but nothing came",closed
+T534,9841976666,2026-11-16T08:07:24,whatsapp,"Order shows delivered, but nothing came",open
+T535,9513600440,2026-11-21T05:21:07,instagram,"Order shows delivered, but nothing came",open
+T536,9895890631,2026-11-11T21:58:00,whatsapp,Order shows delivered but I didn't get it,closed
+T537,9349957310,2026-11-27T04:30:00,email,Order shows delivered but I didn't get it,closed
+T538,9821221887,2026-11-19T12:25:18,instagram,Order shows delivered but I didn't get it,closed
+T539,9456681425,2026-11-27T09:03:00,instagram,"I never got my coffee, refund please",closed
+T540,9460613550,2026-11-24T20:49:36,instagram,Delivery boy never came,open
+T541,9277303722,2026-11-24T18:46:57,whatsapp,mera order kahan hai,open
+T542,9149621604,2026-11-27T03:14:00,email,"Order shows delivered, but nothing came",open
+T543,9871330207,2026-11-22T16:31:27,whatsapp,where is my order??,open
+T544,9463016614,2026-11-19T12:04:08,whatsapp,"Order shows delivered, but nothing came",closed
+T545,9673523188,2026-11-18T21:22:44,whatsapp,"Order shows delivered, but nothing came",closed
+T546,9369953851,2026-11-25T02:14:33,whatsapp,Order shows delivered but I didn't get it,closed
+T547,9872751234,2026-11-19T03:13:43,whatsapp,Why was my order returned?,open
+T548,9513600440,2026-11-18T23:21:07,whatsapp,Order shows delivered but I didn't get it,closed
+T549,9240466536,2026-11-27T08:10:00,whatsapp,Delivery boy never came,closed
+T550,9788785773,2026-11-25T20:04:14,email,Delivery boy never came,closed
+T551,9904745462,2026-11-25T15:36:33,email,Order kab aayega?,open
+T552,9965241839,2026-11-21T17:43:04,instagram,Order shows delivered but I didn't get it,open
+T553,9463016614,2026-11-12T02:04:08,instagram,Delivery boy never came,closed
+T554,9995619255,2026-11-18T14:25:49,whatsapp,Delivery boy never came,open
+T555,9996478772,2026-11-25T17:11:04,whatsapp,Order shows delivered but I didn't get it,closed
+T556,9688343096,2026-11-18T09:33:21,whatsapp,Order shows delivered but I didn't get it,open
+T557,9313814138,2026-11-21T01:10:09,whatsapp,mera order kahan hai,open
+T558,9811890569,2026-11-27T07:19:00,whatsapp,Please cancel my order,open
+T559,9120912992,2026-11-21T02:01:22,whatsapp,Order shows delivered but I didn't get it,open
+T560,9870854579,2026-11-27T05:21:00,email,Please cancel my order,open
+T561,9904745462,2026-11-27T00:31:00,email,"It's been a week, still not delivered",closed
+T562,9460916347,2026-11-19T15:13:35,instagram,Order shows delivered but I didn't get it,open
+T563,9366186631,2026-11-27T03:06:59,instagram,where is my order??,open
+T564,9491541578,2026-11-27T07:06:00,whatsapp,"It's been a week, still not delivered",open
+T565,9110382761,2026-11-25T04:27:39,email,"Order shows delivered, but nothing came",open
+T566,9180943908,2026-11-23T04:07:11,email,Delivery boy never came,open
+T567,9621453189,2026-11-19T00:50:45,whatsapp,Why was my order returned?,open
+T568,9918739736,2026-11-27T00:52:00,email,"It's been a week, still not delivered",open
+T569,9191048514,2026-11-21T13:31:35,instagram,Order shows delivered but I didn't get it,open
+T570,9378304807,2026-11-25T12:57:49,email,Order kab aayega?,closed
+T571,9788785773,2026-11-24T19:04:14,whatsapp,"Order shows delivered, but nothing came",open
+T572,9887906704,2026-11-19T14:18:15,whatsapp,"Order shows delivered, but nothing came",open
+T573,9314289692,2026-11-22T17:16:34,whatsapp,where is my order??,open
+T574,9607526654,2026-11-27T07:34:31,instagram,Why was my order returned?,open
+T575,9566609283,2026-11-13T09:58:20,whatsapp,Delivery boy never came,open
+T576,9304235259,2026-11-27T07:53:00,whatsapp,Delivery boy never came,open
+T577,9804436922,2026-11-27T03:23:00,whatsapp,Order kab ship hoga?,open
+T578,9130816384,2026-11-19T21:36:43,whatsapp,Delivery boy never came,open
+T579,9162196678,2026-11-24T23:29:59,whatsapp,Delivery boy never came,closed
+T580,9607526654,2026-11-19T05:55:00,instagram,"Order shows delivered, but nothing came",open
+T581,9871330207,2026-11-22T18:01:27,whatsapp,Any update??? This is my second message,open
+T582,9872751234,2026-11-19T04:43:43,whatsapp,Any update??? This is my second message,open
+T583,9995619255,2026-11-18T15:55:49,whatsapp,Any update??? This is my second message,open
+T584,9645276696,2026-11-27T10:00:00,whatsapp,Any update??? This is my second message,open
+T585,9607526654,2026-11-27T09:04:31,instagram,Any update??? This is my second message,open
+T586,9607526654,2026-11-19T07:25:00,instagram,Any update??? This is my second message,open
+T587,9180943908,2026-11-23T05:37:11,email,Any update??? This is my second message,open
+T588,9313814138,2026-11-21T08:13:22,whatsapp,Any update??? This is my second message,open

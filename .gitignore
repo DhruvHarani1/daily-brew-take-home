@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.db
+wismo/data/sent_replies.csv
+results_baseline.json
+results_mine.json
