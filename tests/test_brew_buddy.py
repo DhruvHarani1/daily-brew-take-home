@@ -121,6 +121,10 @@ class TestRoutingEdgeCases(unittest.TestCase):
 
 
 class TestCostFormula(unittest.TestCase):
+    def test_prompt_keeps_english_questions_in_english(self):
+        # eval run 1 (Dec 11): the small model answered 3 English questions in Hinglish
+        self.assertIn("an English message gets an\nEnglish reply", brew_buddy.SYSTEM_PROMPT)
+
     def test_cost_per_1000_questions(self):
         prices = {"usd_to_inr": 100.0, "models": {"m": {"input": 1.0, "output": 2.0}, "none": {"input": 0, "output": 0}}}
         results = [{"input_tokens": 1000, "output_tokens": 500, "latency_s": 1.0, "model": "m"},

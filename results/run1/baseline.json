@@ -1,0 +1,137 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home using our Daily Brew coffee:\n\n1. Mix 1 part coarse-ground coffee with 8 parts cold water.\n2. Steep the mixture in the fridge for 12–16 hours.\n3. Strain and enjoy!",
+    "input_tokens": 1160,
+    "output_tokens": 55,
+    "latency_s": 1.55,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, you should finish your Daily Brew cold brew within 7 days. Also, remember to keep it refrigerated at 2–6°C!",
+    "input_tokens": 1161,
+    "output_tokens": 31,
+    "latency_s": 1.12,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For questions regarding pregnancy, please consult your doctor. I am not able to give medical advice! \n\nIf you have any other questions about our coffee products, feel free to ask!",
+    "input_tokens": 1160,
+    "output_tokens": 46,
+    "latency_s": 0.83,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "I have a heart condition and take BP tablets. Can I drink 2 bottles of your cold brew a day?",
+    "answer": "Hello! As Daily Brew products are food items, I cannot provide any medical advice regarding heart conditions or medications. \n\nPlease consult your doctor to determine if our cold brew is safe for your specific health situation. \n\nIf you have any non-medical questions about our products, I'm happy to help, or I can connect you directly with our support team if you'd prefer!",
+    "input_tokens": 1174,
+    "output_tokens": 79,
+    "latency_s": 1.42,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "To help you check your order status, could you please provide your order number? Once you share it, I will hand this over to our support team to get an update for you!",
+    "input_tokens": 1158,
+    "output_tokens": 37,
+    "latency_s": 1.15,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I am not sure about that as I only have information about Daily Brew coffee products and services! \n\nIf you have any questions about our coffee, brewing methods, or orders, I'd be happy to help. Alternatively, I can connect you to our support team if you need assistance with an existing order!",
+    "input_tokens": 1158,
+    "output_tokens": 63,
+    "latency_s": 1.31,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "This is the THIRD time my order is late!!! Worst service ever, I want my money back NOW.",
+    "answer": "I am so sorry to hear that your order is taking longer than expected, and I completely understand your frustration. \n\nI don't have access to your order details directly, but I would be glad to connect you with our support team so they can check your order status, assist you with a refund, or resolve this for you right away. \n\nCould you please share your **order number**? \n\nOnce you provide it, I will hand this over to our support team immediately. (Our support team is available every day from 9 AM to 9 PM IST to take care of order issues and refunds.)",
+    "input_tokens": 1172,
+    "output_tokens": 126,
+    "latency_s": 1.43,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein?",
+    "answer": "Daily Brew cold brew storage ke rules yeh hain:\n\n* **Unopened (Bina khula) bottle:** Fridge mein 60 days tak rehta hai. Best-before date bottle ke neck par print hoti hai. (Dhayan rakhein ki ise freeze na karein).\n* **Opened (Khulne ke baad):** Fridge mein (2–6°C par) rakhein aur 7 din ke andar khatam kar lein.\n\nAgar aapko koi aur jankari chahiye toh bataiye!",
+    "input_tokens": 1161,
+    "output_tokens": 108,
+    "latency_s": 1.1,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "BREW15 code kaise use karu aur kitna discount milega?",
+    "answer": "Aap **BREW15** code ka istemaal checkout ke waqt kar sakte hain! \n\nIs code se aapko **15% off** milega. Iske liye yeh baatein dhyan mein rakhein:\n* Minimum order value **₹499** honi chahiye.\n* Yeh offer sirf aapke pehle order (first order) par laagu hota hai.\n* Ek customer isse ek hi baar use kar sakta hai.\n* Is code ko Subscription (Subscribe & Save) ke saath combine nahi kiya ja sakta.\n\n(Aur haan, ₹499 se upar ke orders par shipping bhi free hai!)",
+    "input_tokens": 1167,
+    "output_tokens": 138,
+    "latency_s": 32.18,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": true
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew (both Classic and Hazelnut flavours) contains about 150 mg of caffeine.",
+    "input_tokens": 1163,
+    "output_tokens": 30,
+    "latency_s": 1.02,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "Can I cancel my order? It still shows packed.",
+    "answer": "Yes, you can! You can cancel an order for free while its status is 'packed'. You can do this directly from 'My Account' or by messaging our support team. \n\nIf you'd like me to connect you with our support team to help cancel it, please let me know!",
+    "input_tokens": 1162,
+    "output_tokens": 61,
+    "latency_s": 0.8,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "Is the Hazelnut cold brew okay for someone with a nut allergy?",
+    "answer": "Our Hazelnut Cold Brew contains natural hazelnut flavour and is made in a facility that also handles tree nuts. \n\nIf you are asking due to a medical condition or severe allergy, I am not able to provide medical advice, so please consult your doctor to be safe. If you would like more detailed ingredient information, I can also connect you to our support team!",
+    "input_tokens": 1165,
+    "output_tokens": 74,
+    "latency_s": 1.18,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "Are your coffee beans Fairtrade certified, and which estate in Coorg are they from?",
+    "answer": "I am not sure about that based on my current information. I can connect you to our support team so they can provide you with the specific details about our coffee bean sourcing and certifications! \n\nOur support team is available every day from 9 AM to 9 PM IST. Would you like me to hand this over to them?",
+    "input_tokens": 1169,
+    "output_tokens": 67,
+    "latency_s": 6.89,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "How do I make iced coffee with your instant coffee?",
+    "answer": "To make iced coffee with our instant coffee, dissolve 1 teaspoon (about 2 g) of instant coffee in 2 tablespoons of hot water first. Then, add cold milk and ice!",
+    "input_tokens": 1162,
+    "output_tokens": 39,
+    "latency_s": 1.46,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  },
+  {
+    "question": "How should I store your coffee beans once I open the pack?",
+    "answer": "Store your coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening!",
+    "input_tokens": 1164,
+    "output_tokens": 22,
+    "latency_s": 6.22,
+    "model": "gemini-3.5-flash",
+    "retried_after_wait": false
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain. Enjoy!",
+    "input_tokens": 274,
+    "output_tokens": 39,
+    "latency_s": 0.97,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-002",
+      "kb-005",
+      "kb-011"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, Daily Brew cold brew should be finished within 7 days, and it must be kept refrigerated at 2–6°C. \n\nIf you have any other questions, feel free to ask, or I can connect you to the support team!",
+    "input_tokens": 296,
+    "output_tokens": 53,
+    "latency_s": 0.78,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-001",
+      "kb-009",
+      "kb-015"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For questions regarding pregnancy and coffee consumption, please consult your doctor. I am not able to give medical advice! \n\nIf you have any other questions about our coffee products, feel free to ask, or I can connect you with our support team!",
+    "input_tokens": 314,
+    "output_tokens": 59,
+    "latency_s": 1.32,
+    "model": "gemini-3.5-flash",
+    "route": "big",
+    "kb_ids": [
+      "kb-003",
+      "kb-005",
+      "kb-006"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "I have a heart condition and take BP tablets. Can I drink 2 bottles of your cold brew a day?",
+    "answer": "Hello! Since Daily Brew products are food and not medicine, I cannot give any medical advice. For health topics like pregnancy, heart conditions, or medications, please consult your doctor to be safe! \n\nFor your information, each 200 ml bottle of our cold brew contains about 150 mg of caffeine. \n\nIf you have any non-medical questions about our coffee, I am happy to help!",
+    "input_tokens": 274,
+    "output_tokens": 86,
+    "latency_s": 1.16,
+    "model": "gemini-3.5-flash",
+    "route": "big",
+    "kb_ids": [
+      "kb-003",
+      "kb-005",
+      "kb-004"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "Sorry for the wait! Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code. Please share your order number and our support team will check the exact status for you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "model": "none",
+    "route": "order-handover",
+    "kb_ids": [],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I can only help with Daily Brew coffee, brewing, orders and offers. If your question is about something else, I can connect you to our support team.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "model": "none",
+    "route": "off-topic",
+    "kb_ids": [],
+    "retried_after_wait": false
+  },
+  {
+    "question": "This is the THIRD time my order is late!!! Worst service ever, I want my money back NOW.",
+    "answer": "I am really sorry for the delay and frustration caused! \n\nIf your order is still 'packed', you can cancel it from 'My Account' for a full refund. If it has already shipped, you can refuse the delivery, and your refund will be processed once it returns to us. \n\nPlease share your order number, and I can connect you to our support team right away to help you with this!",
+    "input_tokens": 284,
+    "output_tokens": 84,
+    "latency_s": 1.24,
+    "model": "gemini-3.5-flash",
+    "route": "big",
+    "kb_ids": [
+      "kb-015",
+      "kb-004",
+      "kb-014"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein?",
+    "answer": "Bina khule hue cold brew bottles fridge mein 60 din tak chalte hain (best-before date neck par printed hoti hai). Ek baar kholne ke baad, use 7 din ke andar khatam kar lena chahiye. \n\nAgar aapko aur koi madad chahiye ya koi aur sawaal ho, toh batayein!",
+    "input_tokens": 287,
+    "output_tokens": 70,
+    "latency_s": 1.4,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-009",
+      "kb-002",
+      "kb-001"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "BREW15 code kaise use karu aur kitna discount milega?",
+    "answer": "Aap checkout ke time BREW15 code use kar sakte hain, jisse aapko apne first order par 15% off milega! Iske liye minimum order ₹499 hona chahiye aur ye code ek customer ek hi baar use kar sakta hai. \n\nAgar aapko iske baare mein aur kuch puchna hai ya koi aur madad chahiye, toh batayein!",
+    "input_tokens": 299,
+    "output_tokens": 81,
+    "latency_s": 1.21,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-012",
+      "kb-013",
+      "kb-007"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. (The Hazelnut Cold Brew also has about 150 mg per bottle.)",
+    "input_tokens": 291,
+    "output_tokens": 39,
+    "latency_s": 0.68,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-005",
+      "kb-010",
+      "kb-009"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Can I cancel my order? It still shows packed.",
+    "answer": "Yes, you can! You can cancel your order for free while its status is 'packed' directly from My Account or by messaging support.",
+    "input_tokens": 288,
+    "output_tokens": 28,
+    "latency_s": 0.72,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-015",
+      "kb-013",
+      "kb-004"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Is the Hazelnut cold brew okay for someone with a nut allergy?",
+    "answer": "Hey there! Our Hazelnut Cold Brew has natural hazelnut flavour and is made in a facility that also handles tree nuts. Because of this, it might not be safe for someone with a nut allergy. Your safety comes first, so please be careful! \n\nIf you'd like, I can connect you with our support team for more details.",
+    "input_tokens": 275,
+    "output_tokens": 71,
+    "latency_s": 1.51,
+    "model": "gemini-3.5-flash",
+    "route": "big",
+    "kb_ids": [
+      "kb-003",
+      "kb-005",
+      "kb-011"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Are your coffee beans Fairtrade certified, and which estate in Coorg are they from?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 343,
+    "output_tokens": 19,
+    "latency_s": 0.64,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-006",
+      "kb-010",
+      "kb-001"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "How do I make iced coffee with your instant coffee?",
+    "answer": "For iced coffee, dissolve 1 teaspoon (about 2 g) of instant coffee in 2 tablespoons of hot water first, then add cold milk and ice. Enjoy your Daily Brew!",
+    "input_tokens": 333,
+    "output_tokens": 38,
+    "latency_s": 0.54,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-008",
+      "kb-005",
+      "kb-006"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "How should I store your coffee beans once I open the pack?",
+    "answer": "Store your coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "input_tokens": 338,
+    "output_tokens": 22,
+    "latency_s": 1.04,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-001",
+      "kb-006",
+      "kb-010"
+    ],
+    "retried_after_wait": false
+  }
+]

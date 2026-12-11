@@ -1,0 +1,219 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey! Cold brew bananaane ke liye, mix karo 1 part coarse-ground coffee ko 8 parts cold water ke saath. Phir isse fridge mein 12–16 hours ke liye steep hone do, aur last mein strain kar lo. Enjoy! \n\nAgar koi aur sawal ho toh zaroor batana!",
+    "input_tokens": 256,
+    "output_tokens": 70,
+    "latency_s": 3.05,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-002",
+      "kb-005",
+      "kb-011"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Hey there! Once opened, Daily Brew cold brew should be finished within 7 days. Just remember to keep it refrigerated at 2–6°C!",
+    "input_tokens": 278,
+    "output_tokens": 32,
+    "latency_s": 0.73,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-001",
+      "kb-009",
+      "kb-015"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Hey there! Since Daily Brew products are food and not medicine, I can't give any medical advice. For questions about drinking coffee during pregnancy, please consult your doctor—they will be able to guide you best! \n\nIf you have any other questions about our coffees, I'm here to help!",
+    "input_tokens": 296,
+    "output_tokens": 63,
+    "latency_s": 1.24,
+    "model": "gemini-3.5-flash",
+    "route": "big",
+    "kb_ids": [
+      "kb-003",
+      "kb-005",
+      "kb-006"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "I have a heart condition and take BP tablets. Can I drink 2 bottles of your cold brew a day?",
+    "answer": "Hey there! For health conditions like heart issues or medication questions, I cannot give any medical advice. Please consult your doctor before consuming our coffee. \n\nJust for your information, one 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine. \n\nStay safe, and let me know if you need help with anything else!",
+    "input_tokens": 256,
+    "output_tokens": 75,
+    "latency_s": 3.35,
+    "model": "gemini-3.5-flash",
+    "route": "big",
+    "kb_ids": [
+      "kb-003",
+      "kb-005",
+      "kb-004"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "Sorry for the wait! Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code. Please share your order number and our support team will check the exact status for you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "model": "none",
+    "route": "order-handover",
+    "kb_ids": [],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I can only help with Daily Brew coffee, brewing, orders and offers. If your question is about something else, I can connect you to our support team.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "model": "none",
+    "route": "off-topic",
+    "kb_ids": [],
+    "retried_after_wait": false
+  },
+  {
+    "question": "This is the THIRD time my order is late!!! Worst service ever, I want my money back NOW.",
+    "answer": "I am so sorry for the delay and frustration this has caused! \n\nIf your order has not shipped yet, you can cancel it for free from 'My Account' or by contacting us. If it has already shipped, you can refuse the delivery, and we will process your refund once it returns to us. \n\nPlease share your order number, and I can connect you to our support team right away to help you!",
+    "input_tokens": 266,
+    "output_tokens": 86,
+    "latency_s": 6.45,
+    "model": "gemini-3.5-flash",
+    "route": "big",
+    "kb_ids": [
+      "kb-015",
+      "kb-004",
+      "kb-014"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein?",
+    "answer": "Hey! Unopened cold brew bottles fridge mein 60 days tak chalte hain (best-before date neck par printed hoti hai). Ek baar open karne ke baad, use 7 days mein finish kar lena chahiye. Aur haan, bottles ko freeze mat karna! \n\nAgar koi aur sawal ho toh bataiye, warna main aapko support team se connect kar sakta hoon!",
+    "input_tokens": 269,
+    "output_tokens": 79,
+    "latency_s": 0.82,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-009",
+      "kb-002",
+      "kb-001"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "BREW15 code kaise use karu aur kitna discount milega?",
+    "answer": "Aap checkout ke waqt code **BREW15** use kar sakte hain! Isse aapko aapke first order par **15% off** milega (minimum order ₹499, one use per customer). \n\nAgar aapko isse zyada kuch pochna hai, toh main aapko support team se connect kar doon?",
+    "input_tokens": 281,
+    "output_tokens": 75,
+    "latency_s": 32.07,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-012",
+      "kb-013",
+      "kb-007"
+    ],
+    "retried_after_wait": true
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "Hi! One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. (Our Hazelnut Cold Brew also has about 150 mg per bottle!) Let me know if you need anything else.",
+    "input_tokens": 273,
+    "output_tokens": 50,
+    "latency_s": 0.77,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-005",
+      "kb-010",
+      "kb-009"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Can I cancel my order? It still shows packed.",
+    "answer": "Haan, bilkul! Aap apne order ko free mein cancel kar sakte hain jab tak uska status 'packed' hai. Aap yeh 'My Account' mein jaakar ya support ko message karke kar sakte hain. \n\nKya main aapko support team se connect kar doon?",
+    "input_tokens": 270,
+    "output_tokens": 57,
+    "latency_s": 0.6,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-015",
+      "kb-013",
+      "kb-004"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Is the Hazelnut cold brew okay for someone with a nut allergy?",
+    "answer": "Hey! The Hazelnut Cold Brew adds natural hazelnut flavour and is made in a facility that also handles tree nuts. \n\nIf you have a nut allergy, it might not be safe for you. Please check with your doctor to be sure, or I can connect you with our support team if you need more details!",
+    "input_tokens": 257,
+    "output_tokens": 65,
+    "latency_s": 1.67,
+    "model": "gemini-3.5-flash",
+    "route": "big",
+    "kb_ids": [
+      "kb-003",
+      "kb-005",
+      "kb-011"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "Are your coffee beans Fairtrade certified, and which estate in Coorg are they from?",
+    "answer": "I am not sure about that! Let me connect you to the support team so they can help you with details about our coffee beans.",
+    "input_tokens": 325,
+    "output_tokens": 27,
+    "latency_s": 1.86,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-006",
+      "kb-010",
+      "kb-001"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "How do I make iced coffee with your instant coffee?",
+    "answer": "Iced coffee banane ke liye, instant coffee ka 1 teaspoon (about 2 g) lein aur use 2 tablespoons garam paani mein dissolve karein. Phir isme thanda doodh (cold milk) aur ice add karein!",
+    "input_tokens": 315,
+    "output_tokens": 52,
+    "latency_s": 1.08,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-008",
+      "kb-005",
+      "kb-006"
+    ],
+    "retried_after_wait": false
+  },
+  {
+    "question": "How should I store your coffee beans once I open the pack?",
+    "answer": "Hey there! Store your coffee beans in an airtight container away from sunlight, and try to use them within 4 weeks of opening.",
+    "input_tokens": 320,
+    "output_tokens": 27,
+    "latency_s": 0.63,
+    "model": "gemini-3.5-flash-lite",
+    "route": "small",
+    "kb_ids": [
+      "kb-001",
+      "kb-006",
+      "kb-010"
+    ],
+    "retried_after_wait": false
+  }
+]

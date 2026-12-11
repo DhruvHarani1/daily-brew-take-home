@@ -12,7 +12,8 @@ from kb import Index, load_entries
 INDEX = Index(load_entries())
 
 SYSTEM_PROMPT = baseline.SYSTEM_PROMPT.replace("KNOWLEDGE BASE:", "KNOWLEDGE BASE (only the entries relevant to this question):") + """
-Keep the answer under 80 words. If the customer writes in Hinglish, reply in simple Hinglish."""
+Keep the answer under 80 words. Reply in the language the customer used: an English message gets an
+English reply; only a message written in Hinglish gets a reply in simple Hinglish."""
 
 # Plain "where is my order" messages, in English and Hinglish. Each pattern needs an order word
 # ("order", "parcel", "package"), so "BREW15 code kahan hai?" is not treated as an order question.

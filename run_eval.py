@@ -67,7 +67,9 @@ def summary(results, prices, grades, column):
     return {"in": sum(r["input_tokens"] for r in results) / n,
             "out": sum(r["output_tokens"] for r in results) / n,
             "cost_1000": cost / n * 1000,
-            "latency": sum(r["latency_s"] for r in results) / n,
+            # a 30 s retry wait is the provider's outage, not our latency: leave those answers out
+            "latency": (sum(r["latency_s"] for r in results if not r.get("retried_after_wait")) /
+                        max(1, sum(1 for r in results if not r.get("retried_after_wait")))),
             "good": good,
             "llm_calls": sum(1 for r in results if r["model"] != "none"),
             "waited": sum(1 for r in results if r.get("retried_after_wait"))}
@@ -90,9 +92,9 @@ def write_table():
                        for m, p in prices["models"].items() if m != "none")
     waited = {name: s["waited"] for name, s in rows if s["waited"]}
     if waited:
-        lines += ["", "Note: latency includes a 30 s retry wait for " +
-                  ", ".join(f"{n} answers in {name}" for name, n in waited.items()) +
-                  ". Re-run (with a bigger EVAL_PAUSE_S) for a clean latency number."]
+        lines += ["", "Note: answers that hit a 30 s retry wait (busy server or rate limit) are left out of "
+                  "average latency: " + ", ".join(f"{n} in {name}" for name, n in waited.items()) +
+                  ". Their tokens and cost are still counted."]
     lines += ["", f"Cost formula, per answer: (input tokens × input price + output tokens × output price) "
                   f"÷ 1,000,000 × {prices['usd_to_inr']} ₹/USD. Averaged over the 15 answers, × 1,000.",
               f"Prices used: {models}. Token counts are the provider's own usage numbers.",

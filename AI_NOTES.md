@@ -36,6 +36,18 @@ word, so "I have not received the BREW15 discount" or a Hinglish product questio
 **Fix:** every pattern now needs an order word (order / parcel / package). Tests in
 `TestRoutingEdgeCases` pin both sides: real order questions still skip the LLM, these don't.
 
+## 4. The cheap version answered English questions in Hinglish
+**What the AI did:** to handle the two Hinglish eval questions, the AI added "If the customer writes in
+Hinglish, reply in simple Hinglish" to my version's prompt. Offline tests use a fake LLM, so nothing could
+check how the real model read that line.
+**How it was caught:** the first real run (Dec 11). Grading the answers against `eval/expected.md` showed
+three plain English questions (cold brew at home, cancel an order, iced coffee) answered in Hinglish. My
+version scored 12 of 15 against the baseline's 15. Kept in `results/run1/`.
+**Fix:** the prompt now says an English message gets an English reply and only a Hinglish message gets a
+Hinglish one; `test_prompt_keeps_english_questions_in_english` fails on the old prompt. Re-run: 14 of 15,
+all English questions in English. The one bad answer left (nut allergy, no "ask your doctor") is in the
+README with the fix I'd make.
+
 ## Smaller ones (also real)
 - **Unrealistic test data.** The first `generate_data.py` left 42 orders from September still "shipped",
   and ticket messages didn't match the order's status ("where is my order?" on a delivered order).

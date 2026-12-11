@@ -88,6 +88,18 @@ I gave the agent a Gemini key (kept only in the git-ignored `.env`). What happen
   `gemini-3.5-flash`. The agent added `--resume` so the next day's run keeps the 12 paid-for answers
   and raised the retry count from 3 to 5.
 
-## 10. Not done by the agent
-- "A decision I made against the AI" in AI_NOTES is mine to write.
+## 10. Finishing the run (Dec 11)
+After the daily limit reset, the agent ran `python run_eval.py --resume`: the baseline's last 3 answers,
+then my version (13 LLM calls, 2 skipped). Then:
+- Grading against `eval/expected.md` (eval-grader role) found my version answering 3 English questions in
+  Hinglish: 12 of 15. The run is kept in `results/run1/`.
+- The agent changed the language line in the prompt, added a test that fails on the old line, moved the
+  first run aside and re-ran my version only. Re-run: 14 of 15; the one bad answer is the nut-allergy
+  question, which left out "ask your doctor".
+- Latency now leaves out answers that hit a 30 s retry wait (the provider's outage, not ours).
+Final: ₹214.47 → ₹38.14 per 1,000 questions, 1164 → 260 input tokens per question. 35 tests pass.
+
+## 11. Not done by the agent
+- "A decision I made against the AI" in AI_NOTES is about a real step in this session: I stopped the push
+  until I had read every document.
 - The agent did not share the repo with anyone or email anything.

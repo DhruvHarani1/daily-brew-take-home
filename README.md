@@ -7,7 +7,7 @@ Python 3.10+ and the standard library only. Nothing to install.
 ```bash
 git clone <this repo> && cd <this repo>
 
-# 1. Tests: no API key needed (34 tests, about 1 second)
+# 1. Tests: no API key needed (35 tests, about 1 second)
 python -m unittest discover -s tests -v
 
 # 2. Part C: the support tool (no API key needed)
@@ -27,15 +27,28 @@ python run_eval.py --table               # builds results/results_table.md
 
 ### Results
 
-> **Status: run in progress.** The first run got 12 of the 15 baseline answers before Gemini's free
-> daily limit (20 requests to 3.5 Flash) ran out; it finishes with `python run_eval.py --resume` after the
-> limit resets. The table is filled only from `results/*.json`, the provider's own token counts.
-> Nothing here is typed by hand or estimated.
+Real run, Dec 11 2026, Gemini 3.5 Flash (big) and 3.5 Flash-Lite (small). Every number below comes from
+`results/*.json`, the provider's own token counts; nothing is typed by hand or estimated.
 
-| Version | Avg input tokens | Avg output tokens | Est. cost per 1,000 questions (₹) | Avg latency (s) | Good answers (out of 15) |
-|---|---|---|---|---|---|
-| Baseline | in progress | | | | |
-| Mine | in progress | | | | |
+| Version | Avg input tokens | Avg output tokens | Est. cost per 1,000 questions (₹) | Avg latency (s) | Good answers (out of 15) | LLM calls |
+|---|---|---|---|---|---|---|
+| Baseline | 1164 | 65 | 214.47 | 1.96 | 15 | 15 of 15 |
+| Mine | 260 | 46 | 38.14 | 0.88 | 14 | 13 of 15 |
+
+**About 82% cheaper per 1,000 questions (₹214.47 → ₹38.14), for one weaker answer.** The one bad answer
+is the nut-allergy question (Q12): it warns the Hazelnut brew may not be safe and gives the tree-nut fact,
+but leaves out "check with your doctor", which the baseline keeps. Fix I'd make next: add kb-003's line to
+the prompt for allergy questions, and a test for it. One baseline answer hit a 30 s retry wait (busy server),
+so it is left out of the latency average; its tokens and cost still count.
+
+**The first run of my version scored 12 of 15** (`results/run1/`): it answered three English questions
+(cold brew, cancel, iced coffee) in Hinglish, because the prompt line "reply in Hinglish to a Hinglish
+question" was over-applied. I changed the line to say an English message gets an English reply, added a
+test for it, and re-ran my version only (the baseline was unchanged). Both runs are kept.
+
+**Grading:** each answer was marked y/n against `eval/expected.md` by the AI agent in the eval-grader
+role, reading every answer in full. The reason for every n and every close call is in the `note` column of
+`results/grades.csv`; see `results/GRADING.md`.
 
 **Cost formula, per answer:**
 `(input tokens × input price + output tokens × output price) ÷ 1,000,000 × USD→INR rate`,
@@ -46,7 +59,7 @@ pricing pages, checked 10 Dec 2026; ₹92 per USD). A skipped LLM call costs ₹
 **What was measured offline (no API key):** with a fake LLM that only records what it is sent,
 the baseline sends about **4,128 characters per question** (whole KB, every time) and my version
 sends about **915 characters per question** on average, and makes **13 LLM calls instead of 15**.
-That is characters, not tokens, and says nothing about answer quality. The real numbers come from the run.
+That is characters, not tokens, and says nothing about answer quality; the table above has the real numbers.
 
 **API spend:** the eval makes at most 30 calls; on Gemini's free tier it costs ₹0. The free tier
 allows 20 calls a day to 3.5 Flash, so if a run stops on a quota error, run `python run_eval.py --resume`
@@ -62,7 +75,7 @@ the next day: it keeps the answers already saved.
 | 4. Routing | Small model by default; big model for medical or angry messages | The expensive model is kept where a weak answer costs the most |
 | Safety | Medical messages always get kb-003 (no medical advice) and kb-005 (caffeine) and never the canned order reply | Cheaper must not mean less safe |
 
-Prompt also asks for under 80 words and a Hinglish reply to a Hinglish question.
+Prompt also asks for under 80 words, and a reply in the customer's language: English for English, simple Hinglish only for Hinglish.
 
 Route of each eval question (from `route()`, checked offline): 9 small model, 4 big model
 (pregnancy, heart + BP tablets, angry customer, nut allergy), 1 order hand-over, 1 off-topic.
@@ -75,7 +88,7 @@ an answer about the refund.
 `eval/questions.txt` (15): how-to, storage, 2 medical, 1 order status, 1 off-topic (IPL), 1 angry,
 2 Hinglish, caffeine, cancel, nut allergy, 1 unanswerable (Fairtrade / estate: not in the KB, so a
 good answer says it doesn't know), iced instant coffee, bean storage.
-`eval/expected.md` says what a good answer contains. Grading is by a person, y/n, in `results/grades.csv`.
+`eval/expected.md` says what a good answer contains. Grading is y/n per answer in `results/grades.csv`, with a note for each n.
 
 ### Bonus: launching in Dubai
 Keep the code the same and make the market a setting: one KB folder per market (`kb/in/`, `kb/ae/`)
@@ -114,10 +127,10 @@ login, since the page shows customer phone numbers.
 ## What was and wasn't run
 | Thing | Run? |
 |---|---|
-| All 34 tests (retrieval, routing, cost formula, WISMO, a fake Gemini server, the full eval pipeline with a fake LLM) | Yes, pass |
+| All 35 tests (retrieval, routing, cost formula, WISMO, a fake Gemini server, the full eval pipeline with a fake LLM) | Yes, pass |
 | Part C CLI and web page, by hand | Yes |
 | 1 lakh benchmark | Yes, numbers above |
-| Real Gemini calls / the results table | In progress: 12 of 15 baseline answers so far (free daily limit) |
+| Real Gemini calls / the results table | Yes, Dec 11: baseline 15 answers, my version twice (before and after the language fix) |
 
 ## If I had another week
 1. Run the eval 3 times and report the spread, not one number (latency and answers vary).

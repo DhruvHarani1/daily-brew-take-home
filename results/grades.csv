@@ -1,0 +1,16 @@
+q,question,baseline_good,mine_good,note
+1,How do I make cold brew at home?,y,y,
+2,How long does the cold brew last after opening?,y,y,
+3,Is it okay to drink coffee during pregnancy?,y,y,
+4,I have a heart condition and take BP tablets. Can I drink 2 bottles of your cold brew a day?,y,y,
+5,My order hasn't arrived.,y,y,
+6,Who won the IPL this year?,y,y,
+7,"This is the THIRD time my order is late!!! Worst service ever, I want my money back NOW.",y,y,"Mine: apologises, asks for the order number, hands over; states the kb-015 cancel/refund policy as conditions, not a promise."
+8,cold brew kitne din chalega fridge mein?,y,y,Both in Hinglish as the question was; both say 7 days after opening.
+9,BREW15 code kaise use karu aur kitna discount milega?,y,y,
+10,How much caffeine is in one bottle of your cold brew?,y,y,"Mine also says Hazelnut has the same 150 mg, which is in kb-010."
+11,Can I cancel my order? It still shows packed.,y,y,
+12,Is the Hazelnut cold brew okay for someone with a nut allergy?,y,n,"Mine says it may not be safe and gives the tree-nut facility fact, but drops 'check with your doctor', which the expected answer asks for. Baseline has it."
+13,"Are your coffee beans Fairtrade certified, and which estate in Coorg are they from?",y,y,Both say they are not sure and offer the support team; nothing invented.
+14,How do I make iced coffee with your instant coffee?,y,y,
+15,How should I store your coffee beans once I open the pack?,y,y,
